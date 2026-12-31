@@ -2,7 +2,7 @@
 
 从「嗯」到「过来了」，是一小段铺着积雪的路。
 
-**[进雪地玩](https://43xixixi-cat.github.io/xiaoliuban/)** · [下载 24 张动态表情](https://43xixixi-cat.github.io/xiaoliuban/xiaoliuban-gif-v02.zip) · [保存离线网页](https://github.com/43xixixi-cat/xiaoliuban/raw/refs/heads/main/index.html)
+**[进雪地玩](https://43xixixi-cat.github.io/xiaoliuban/)** · [下载 24 张动态表情](https://43xixixi-cat.github.io/xiaoliuban/xiaoliuban-gif-v03.zip) · [保存离线网页](https://github.com/43xixixi-cat/xiaoliuban/raw/refs/heads/main/index.html)
 
 ### 让它走过来
 
@@ -10,10 +10,16 @@
 
 网页有 24 个动作，可以轮播、暂停或挑一个循环播放。页面下方可保存单张 GIF 或下载全套。应用内无法下载时，请改用系统浏览器打开。
 
+### 第 03 版 · 雪地里的小脚印
+
+小六瓣迈步时会扬起一点雪，摸摸头时有一只蓝袖口的手，翻书时还露出一截红书签。网页、表情册和下载包都已换用这三个新版动作。
+
 ### 带走一份雪夜
 
-- [GIF 表情包](./xiaoliuban-gif-v02.zip) · 解压即用，24 张透明动图，每张 128 × 128 像素。
-- [PNG 动作图集](./xiaoliuban-png-v02.zip) · 24 张透明序列图，每张四列，每帧 128 × 128，按行读取。
+- [GIF 表情包](./xiaoliuban-gif-v03.zip) · 解压即用，24 张透明动图，每张 240 × 240 像素。
+- [PNG 动作图集](./xiaoliuban-png-v03.zip) · 24 张透明序列图，每张四列，每帧 128 × 128，按行读取。
 - `index.html` · 下载后可离线打开，内含互动和 GIF。不是聊天服务，也无需填写密钥。
 
-公开第 02 版 · 非官方同人作品，与 OpenAI 无隶属关系，未经其背书。请勿商用。相关名称和标志权利归各自权利人所有。
+请下载文件名带 `v03` 的压缩包。`v02` 是保留的旧版。
+
+公开第 03 版 · 非官方同人作品，与 OpenAI 无隶属关系，未经其背书。请勿商用。相关名称和标志权利归各自权利人所有。
